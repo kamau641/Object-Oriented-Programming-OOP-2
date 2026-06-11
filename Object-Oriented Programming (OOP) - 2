@@ -1,0 +1,12 @@
+class Robot:
+    def __init__(self, name):
+        # 'self.name' creates an attribute for the specific instance
+        self.name = name
+
+    def say_hello(self):
+        # Accessing the instance attribute using 'self'
+        print(f"Hello, my name is {self.name}!")
+
+# Creating an instance
+my_robot = Robot("R2-D2")
+my_robot.say_hello() 
